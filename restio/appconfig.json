@@ -1,6 +1,9 @@
 {
   "ios": {
     "minVersion": "1.0.0",
-    "latestVersion": "1.4.1"
+    "latestVersion": "1.5.2"
+  },
+  "macos": {
+    "latestVersion": "1.5.2"
   }
 }
