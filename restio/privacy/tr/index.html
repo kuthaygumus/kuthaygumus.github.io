@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
     <meta property="og:title" content="Restio — Gizlilik Politikası">
-    <meta property="og:description" content="Restio Gizlilik Politikası. Takip yok, analitik yok, üçüncü taraf veri toplama yok.">
+    <meta property="og:description" content="Restio Gizlilik Politikası. Takip yok, üçüncü taraf SDK yok, üçüncü taraf veri toplama yok.">
     <meta property="og:type" content="website">
     <link rel="alternate" hreflang="en" href="/restio/privacy/en/">
     <link rel="alternate" hreflang="tr" href="/restio/privacy/tr/">
@@ -61,14 +61,14 @@
 
     <article role="main">
         <header>
-            <p>Son güncelleme: 2 Aralık 2026</p>
+            <p>Son güncelleme: 13 Aralık 2026</p>
             <h1>Gizlilik Politikası</h1>
         </header>
 
         <p>Restio ("biz" veya "uygulama"), Kuthay Gumus ("geliştirici") tarafından geliştirilen, daha sağlıklı ekran molaları vermenize yardımcı olmak için tasarlanmış iPhone, iPad, Apple Watch ve Mac için bir bilinçli dinlenme zamanlayıcısıdır. Geliştirici, yürürlükteki veri koruma mevzuatı kapsamında veri sorumlusudur. Bu Gizlilik Politikası, Restio'nun hangi bilgilere eriştiğini, bu bilgilerin nasıl işlendiğini ve size sunulan seçenekleri açıklamaktadır.</p>
 
         <h2 id="toplamadigimiz-bilgiler">Toplamadığımız Bilgiler</h2>
-        <p>Restio, kişisel bilgilerinizi tarafımıza ait veya tarafımızca işletilen herhangi bir sunucuya toplamaz, depolamaz veya iletmez. Uygulama analitik çerçeve, reklam SDK'sı, çökme raporlama hizmeti ve hiçbir türde üçüncü taraf takibi içermez. Kullanıcı verilerini hiçbir üçüncü tarafa satmıyor, paylaşmıyor veya kiralamıyoruz.</p>
+        <p>Restio, kişisel bilgilerinizi tarafımıza ait veya tarafımızca işletilen herhangi bir sunucuya toplamaz, depolamaz veya iletmez. Uygulama üçüncü taraf analitik çerçeve, reklam SDK'sı, çökme raporlama hizmeti ve hiçbir türde üçüncü taraf takibi içermez. Yalnızca aşağıda açıklanan anonim kullanım sayaçlarını tutar. Kullanıcı verilerini hiçbir üçüncü tarafa satmıyor, paylaşmıyor veya kiralamıyoruz.</p>
 
         <h2 id="cihaz-uzerinde-veri">Cihaz Üzerinde Veri</h2>
         <p>Dinlenme oturumlarınız, serileriniz, tercihleriniz ve uygulama ayarlarınız Apple çerçeveleri kullanılarak cihazınızda yerel olarak saklanır. Bu veriler cihazınızda kalır ve aşağıda açıklanan iCloud eşitlemeyi etkinleştirmeyi seçmediğiniz sürece tarafımızca erişilemez.</p>
@@ -77,12 +77,15 @@
         <h2 id="icloud-esitleme">iCloud Eşitleme</h2>
         <p>Cihazınızda iCloud etkinse, Restio uygulama verilerinizi özel iCloud kapsayıcınız aracılığıyla Apple cihazlarınız arasında eşitleyebilir. Bu verilere yalnızca siz Apple Kimliğiniz aracılığıyla erişebilirsiniz. iCloud verilerinize erişme, okuma veya değiştirme imkanımız yoktur. Apple'ın bulut altyapısı bu verileri ikamet ettiğiniz ülkenin dışındaki ülkelerde depolayabilir ve işleyebilir; bu tür aktarımlar Apple'ın kendi güvencesi altında yapılır ve Apple'ın <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Gizlilik Politikası</a> tarafından yönetilmektedir.</p>
 
+        <h2 id="anonim-kullanim-sayaclari">Anonim Kullanım Sayaçları</h2>
+        <p>Restio, 1.5.3 sürümünden itibaren, uygulamanın hangi bölümlerinin işe yaradığını anlamak için küçük ve sabit bir kilometre taşı listesini sayar. Örnekler: "tanıtım tamamlandı", "satın alma ekranı gösterildi" ve "uygulama 7. farklı günde açıldı". Her kilometre taşı bir cihazda en fazla bir kez sayılır. Sayım, Apple'ın iCloud (CloudKit) genel veritabanındaki ortak bir toplama 1 ekler. Bu toplam yalnızca takvim haftası, kilometre taşının adı, uygulama sürümü, cihazınızın dili ve cihazınızda sayımın başladığı takvim haftası ile ayrılır; ayrıca Mac'te olup olmadığı. Mola oturumları, sağlık verisi veya ayarlar bu sayıma dahil edilmez; cihaz tanımlayıcısı, IP adresi veya konum da edilmez. Bu toplamları kimseyi tanımlamak için kullanmayız. Apple, CloudKit isteklerini kendi gizlilik politikası kapsamında işler. Her CloudKit isteği gibi bu istek de uygulamaya özel, takma adlı bir iCloud tanımlayıcısı taşır; biz bunu hiçbir zaman kullanmayız. iCloud'a giriş yapmadıysanız hiçbir şey gönderilmez. App Store'da bu, "Kullanım Verileri – Ürün Etkileşimi, sizinle ilişkilendirilmez, analiz için kullanılır" olarak görünür.</p>
+
         <h2 id="healthkit">Apple HealthKit</h2>
         <p>Açık önceden rızanızla, Restio Apple HealthKit'e Bilinçli Dakikalar yazabilir. Bu erişim <strong>yalnızca yazma</strong> amaçlıdır — Restio, HealthKit'ten mevcut sağlık verilerini okumaz, sorgulamaz veya erişmez.</p>
         <p>Tüm HealthKit verileri cihazınızda (veya Sağlık için iCloud kullanıyorsanız özel Sağlık veri deponuzda) kalır. Restio, HealthKit verilerini reklam, veri madenciliği veya dinlenme oturumlarınızı kaydetme dışında herhangi bir amaç için kullanmaz. Bu, Apple'ın <a href="https://developer.apple.com/documentation/healthkit" rel="noopener noreferrer">HealthKit yönergeleri</a> ile uyumlu olacak şekilde tasarlanmıştır.</p>
 
         <h2 id="ag-erisimi">Ağ Erişimi</h2>
-        <p>Restio, kişisel verilerinizi bize toplamak veya iletmek için hiçbir ağ isteği göndermez. Yukarıda açıklanan Apple iCloud eşitlemesi dışında, uygulamanın bu web sitesine yaptığı tek istek bir sürüm kontrolüdür (iPhone ve iPad'de açılışta, Mac'te menü çubuğu penceresini açtığınızda): güncelleme olup olmadığını görmek için küçük bir yapılandırma dosyası (appconfig.json) indirir. Bu istek hiçbir kişisel veri, hesap veya cihaz tanımlayıcısı içermez. Her web sitesinde olduğu gibi, barındırma sağlayıcımız GitHub Pages (GitHub, Inc. tarafından işletilir) güvenlik ve işletim amacıyla IP adresinizi sunucu kayıtlarında kısa süreliğine işleyebilir; bu kayıtları almıyor ve kullanmıyoruz. Restio bunun dışında ağa yalnızca App Store, yasal sayfalarımız veya bir geri bildirim e-postasına giden bir bağlantıya dokunduğunuzda erişir.</p>
+        <p>Restio, kişisel verilerinizi bize toplamak veya iletmek için hiçbir ağ isteği göndermez. Yukarıda açıklanan Apple iCloud eşitlemesi ve yine Apple'ın iCloud (CloudKit) hizmetine giden, aşağıda açıklanan anonim kullanım sayaçları dışında, uygulamanın bu web sitesine yaptığı tek istek bir sürüm kontrolüdür (iPhone ve iPad'de açılışta, Mac'te menü çubuğu penceresini açtığınızda): güncelleme olup olmadığını görmek için küçük bir yapılandırma dosyası (appconfig.json) indirir. Bu istek hiçbir kişisel veri, hesap veya cihaz tanımlayıcısı içermez. Her web sitesinde olduğu gibi, barındırma sağlayıcımız GitHub Pages (GitHub, Inc. tarafından işletilir) güvenlik ve işletim amacıyla IP adresinizi sunucu kayıtlarında kısa süreliğine işleyebilir; bu kayıtları almıyor ve kullanmıyoruz. Restio bunun dışında ağa yalnızca App Store, yasal sayfalarımız veya bir geri bildirim e-postasına giden bir bağlantıya dokunduğunuzda erişir.</p>
 
         <h2 id="uygulama-ici-satin-almalar">Uygulama İçi Satın Almalar</h2>
         <p>Restio, tamamen Apple App Store tarafından yönetilen abonelikler ve tek seferlik satın alma yoluyla isteğe bağlı premium özellikler sunar. Ödeme bilgilerinizi, fatura adresinizi veya Apple Kimliği bilgilerinizi almıyor, işlemiyor veya saklamıyoruz. Tüm işlem verileri Apple'ın <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Gizlilik Politikası</a> tarafından yönetilmektedir.</p>
