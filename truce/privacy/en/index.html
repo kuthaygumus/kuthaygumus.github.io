@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
     <meta property="og:title" content="Truce — Privacy Policy">
-    <meta property="og:description" content="Privacy Policy for Truce. No account, no cloud, no tracking, no analytics, no third-party data collection.">
+    <meta property="og:description" content="Privacy Policy for Truce. No account, no tracking, no third-party SDKs. Only anonymous, aggregate usage counts.">
     <meta property="og:type" content="website">
     <link rel="alternate" hreflang="en" href="/truce/privacy/en/">
     <link rel="alternate" hreflang="tr" href="/truce/privacy/tr/">
@@ -61,7 +61,7 @@
 
     <article role="main">
         <header>
-            <p>Last updated: October 18, 2026</p>
+            <p>Last updated: December 10, 2026</p>
             <h1>Privacy Policy</h1>
         </header>
 
@@ -71,10 +71,13 @@
         <p>Truce does not collect, store, or transmit personal information to any server owned or operated by us. There is <strong>no account, no sign-in, and no cloud sync</strong>. The app contains <strong>no analytics frameworks, no advertising SDKs, no crash reporting services, and no third-party tracking SDKs of any kind</strong>. We do not use fingerprinting or any form of user identification. We do not collect device identifiers, IP addresses, or location data. We do not sell, share, or rent user data to any third party.</p>
 
         <h2 id="on-device-data">On-Device Data</h2>
-        <p>All your data is stored locally on your device using Apple's SwiftData framework. Your streak, your together date and countdowns, an optional couple photo, your settings, and any entries you make remain on your device. <strong>We do not operate any server or backend, and your data never touches our infrastructure.</strong> There is no Truce account and nothing is uploaded by the app.</p>
+        <p>All your data is stored locally on your device using Apple's SwiftData framework. Your streak, your together date and countdowns, an optional couple photo, your settings, and any entries you make remain on your device. <strong>We do not operate any server or backend, and your data never touches our infrastructure.</strong> There is no Truce account, and apart from the anonymous usage counts described below, nothing is uploaded by the app.</p>
 
         <h2 id="network-access">Network Access</h2>
-        <p>The app makes <strong>no network requests to collect or transmit your data</strong>. The only time the app opens the network is when <strong>you</strong> tap a legal or support link (Privacy, Terms, or Support), which opens in an in-app browser view. No data about you is sent in the background, and no information is exchanged with any external service during normal use.</p>
+        <p>The app makes <strong>no network requests to collect or transmit your personal data</strong>. It opens the network in two cases. The first is when <strong>you</strong> tap a legal or support link (Privacy, Terms, or Support), which opens in an in-app browser view. The second is in the background, to send the anonymous usage counts described in the next section to Apple's iCloud (CloudKit) service. Nothing else about you is sent.</p>
+
+        <h2 id="anonymous-usage-counts">Anonymous Usage Counts</h2>
+        <p>Since version 2.0.2, Truce counts a small, fixed set of app milestones to learn which parts of the app help people. Examples are "onboarding finished", "a purchase screen was shown" and "the app was opened on a 7th different day". Each milestone is counted <strong>at most once per device</strong>. Counting adds 1 to a shared tally in Apple's iCloud (CloudKit) public database. The tally is keyed only by the calendar week, the milestone name, the app version and your device's language. <strong>No name, photo, date, streak, nickname, text you enter, device identifier, IP address or location is included</strong>, and we do not use these tallies to identify anyone. Apple processes CloudKit requests under its own privacy policy. Like every CloudKit request, the request carries a pseudonymous, app-specific iCloud identifier, and we never use it. If you are not signed in to iCloud, nothing is sent. On the App Store this appears as "Usage Data – Product Interaction, not linked to you, used for analytics".</p>
 
         <h2 id="permissions">Permissions</h2>
         <p>Truce requests <strong>no access to your personal data or device sensors</strong>. The app does not request location, contacts, photos, microphone, camera, or health access. It simply tracks the day count and information you choose to enter. If you choose to add a couple photo, you pick it with Apple's system photo picker, which hands Truce only the one photo you select and gives it no access to your photo library. Truce saves a resized copy on your device, where only Truce and its own widgets can read it, and never uploads it.</p>

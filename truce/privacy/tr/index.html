@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
     <meta property="og:title" content="Truce — Gizlilik Politikası">
-    <meta property="og:description" content="Truce için Gizlilik Politikası. Hesap yok, bulut yok, takip yok, analitik yok, üçüncü taraf veri toplama yok.">
+    <meta property="og:description" content="Truce için Gizlilik Politikası. Hesap yok, takip yok, üçüncü taraf SDK yok. Yalnızca anonim, toplu kullanım sayımları.">
     <meta property="og:type" content="website">
     <link rel="alternate" hreflang="en" href="/truce/privacy/en/">
     <link rel="alternate" hreflang="tr" href="/truce/privacy/tr/">
@@ -61,7 +61,7 @@
 
     <article role="main">
         <header>
-            <p>Son güncelleme: 18 Ekim 2026</p>
+            <p>Son güncelleme: 10 Aralık 2026</p>
             <h1>Gizlilik Politikası</h1>
         </header>
 
@@ -71,10 +71,13 @@
         <p>Truce, kişisel bilgilerinizi tarafımıza ait veya tarafımızca işletilen herhangi bir sunucuya toplamaz, depolamaz veya iletmez. <strong>Hesap, oturum açma ve bulut eşitleme yoktur.</strong> Uygulama <strong>hiçbir türde analitik çerçeve, reklam SDK'sı, çökme raporlama hizmeti ve üçüncü taraf takip SDK'sı içermez</strong>. Parmak izi veya herhangi bir kullanıcı tanımlama yöntemi kullanmıyoruz. Cihaz tanımlayıcıları, IP adresleri veya konum verileri toplamıyoruz. Kullanıcı verilerini hiçbir üçüncü tarafa satmıyor, paylaşmıyor veya kiralamıyoruz.</p>
 
         <h2 id="cihaz-uzerinde-veri">Cihaz Üzerinde Veri</h2>
-        <p>Tüm verileriniz Apple'ın SwiftData çerçevesi kullanılarak cihazınızda yerel olarak saklanır. Seriniz, birlikte tarihiniz ve geri sayımlarınız, isteğe bağlı çift fotoğrafınız, ayarlarınız ve girdiğiniz her şey cihazınızda kalır. <strong>Herhangi bir sunucu veya arka uç işletmiyoruz ve verileriniz hiçbir zaman bizim altyapımıza ulaşmaz.</strong> Truce hesabı yoktur ve uygulama tarafından hiçbir şey yüklenmez.</p>
+        <p>Tüm verileriniz Apple'ın SwiftData çerçevesi kullanılarak cihazınızda yerel olarak saklanır. Seriniz, birlikte tarihiniz ve geri sayımlarınız, isteğe bağlı çift fotoğrafınız, ayarlarınız ve girdiğiniz her şey cihazınızda kalır. <strong>Herhangi bir sunucu veya arka uç işletmiyoruz ve verileriniz hiçbir zaman bizim altyapımıza ulaşmaz.</strong> Truce hesabı yoktur ve aşağıda anlatılan anonim kullanım sayımları dışında uygulama hiçbir şey yüklemez.</p>
 
         <h2 id="ag-erisimi">Ağ Erişimi</h2>
-        <p>Uygulama, <strong>verilerinizi toplamak veya iletmek için hiçbir ağ isteği yapmaz</strong>. Uygulamanın ağı açtığı tek an, <strong>sizin</strong> bir yasal ya da destek bağlantısına (Gizlilik, Koşullar veya Destek) dokunduğunuz andır; bu bağlantı uygulama içi bir tarayıcı görünümünde açılır. Arka planda sizinle ilgili hiçbir veri gönderilmez ve normal kullanım sırasında herhangi bir harici hizmetle bilgi alışverişi yapılmaz.</p>
+        <p>Uygulama, <strong>kişisel verilerinizi toplamak veya iletmek için hiçbir ağ isteği yapmaz</strong>. Ağı iki durumda açar. İlki, <strong>sizin</strong> bir yasal ya da destek bağlantısına (Gizlilik, Koşullar veya Destek) dokunduğunuz andır; bu bağlantı uygulama içi bir tarayıcı görünümünde açılır. İkincisi, bir sonraki bölümde anlatılan anonim kullanım sayımlarının arka planda Apple'ın iCloud (CloudKit) hizmetine gönderilmesidir. Sizinle ilgili başka hiçbir şey gönderilmez.</p>
+
+        <h2 id="anonim-kullanim-sayimlari">Anonim Kullanım Sayımları</h2>
+        <p>Truce, 2.0.2 sürümünden bu yana uygulamanın hangi bölümlerinin işe yaradığını anlamak için küçük ve sabit bir uygulama adımları listesini sayar. Örnekler: "tanıtım tamamlandı", "bir satın alma ekranı gösterildi" ve "uygulama 7. farklı günde açıldı". Her adım <strong>bir cihazda en fazla bir kez</strong> sayılır. Sayım, Apple'ın iCloud (CloudKit) genel veritabanındaki ortak bir sayaca 1 ekler. Bu sayaç yalnızca takvim haftası, adımın adı, uygulama sürümü ve cihazınızın diliyle ayrılır. <strong>Ad, fotoğraf, tarih, seri, takma ad, girdiğiniz metin, cihaz tanımlayıcısı, IP adresi veya konum dahil edilmez</strong> ve bu sayaçları kimseyi tanımlamak için kullanmayız. Apple, CloudKit isteklerini kendi gizlilik politikası çerçevesinde işler. Her CloudKit isteği gibi bu istek de uygulamaya özgü, takma adlı bir iCloud tanımlayıcısı taşır; bu tanımlayıcıyı hiçbir zaman kullanmayız. iCloud'a giriş yapmamışsanız hiçbir şey gönderilmez. App Store'da bu, "Kullanım Verileri – Ürün Etkileşimi, sizinle ilişkilendirilmez, analiz için kullanılır" olarak görünür.</p>
 
         <h2 id="izinler">İzinler</h2>
         <p>Truce, <strong>kişisel verilerinize veya cihaz sensörlerinize erişim talep etmez</strong>. Uygulama konum, kişiler, fotoğraflar, mikrofon, kamera veya sağlık erişimi istemez. Yalnızca gün sayısını ve girmeyi tercih ettiğiniz bilgileri takip eder. Bir çift fotoğrafı eklemeyi seçerseniz, fotoğrafı Apple'ın sistem fotoğraf seçicisiyle seçersiniz; bu seçici Truce'a yalnızca seçtiğiniz tek fotoğrafı verir ve fotoğraf arşivinize erişim tanımaz. Truce, fotoğrafın küçültülmüş bir kopyasını cihazınızda, yalnızca Truce'un ve kendi widget'larının okuyabildiği bir alanda saklar ve hiçbir zaman yüklemez.</p>
